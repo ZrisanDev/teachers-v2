@@ -1,0 +1,462 @@
+{
+  "page": {
+    "background": "#F3F4F6",
+    "layout": "flex-column",
+    "padding": "40px 20px"
+  },
+  "backButton": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "8px",
+    "marginBottom": "32px",
+    "icon": {
+      "type": "arrow-left",
+      "color": "#374151",
+      "size": "18px"
+    },
+    "text": {
+      "content": "Regresar",
+      "fontSize": "15px",
+      "fontWeight": "500",
+      "color": "#374151"
+    },
+    "cursor": "pointer",
+    "hover": {
+      "color": "#111827"
+    }
+  },
+  "professorHeader": {
+    "background": "#FFFFFF",
+    "borderRadius": "16px",
+    "padding": "32px",
+    "marginBottom": "24px",
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center",
+    "boxShadow": "0 1px 3px rgba(0, 0, 0, 0.1)",
+    "leftSection": {
+      "display": "flex",
+      "gap": "24px",
+      "alignItems": "center",
+      "avatar": {
+        "width": "120px",
+        "height": "120px",
+        "borderRadius": "50%",
+        "background": "linear-gradient(135deg, #FDE68A 0%, #FCA5A5 100%)",
+        "padding": "8px",
+        "display": "flex",
+        "alignItems": "center",
+        "justifyContent": "center",
+        "image": {
+          "width": "100%",
+          "height": "100%",
+          "borderRadius": "50%"
+        }
+      },
+      "info": {
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "8px",
+        "name": {
+          "fontSize": "28px",
+          "fontWeight": "700",
+          "color": "#111827",
+          "marginBottom": "4px"
+        },
+        "subjects": {
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "color": "#6B7280",
+          "lineHeight": "1.5",
+          "marginBottom": "8px"
+        },
+        "rating": {
+          "display": "flex",
+          "alignItems": "center",
+          "gap": "8px",
+          "stars": {
+            "display": "flex",
+            "gap": "4px",
+            "color": "#FBBF24",
+            "size": "18px"
+          },
+          "score": {
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "color": "#111827"
+          }
+        }
+      }
+    },
+    "rightSection": {
+      "display": "flex",
+      "gap": "12px",
+      "googleButton": {
+        "background": "#FFFFFF",
+        "border": "1px solid #D1D5DB",
+        "borderRadius": "10px",
+        "padding": "12px 20px",
+        "display": "flex",
+        "alignItems": "center",
+        "gap": "8px",
+        "cursor": "pointer",
+        "icon": {
+          "type": "google",
+          "size": "18px"
+        },
+        "text": {
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "#374151"
+        },
+        "hover": {
+          "background": "#F9FAFB",
+          "borderColor": "#9CA3AF"
+        }
+      },
+      "rateButton": {
+        "background": "#3B82F6",
+        "border": "none",
+        "borderRadius": "10px",
+        "padding": "12px 24px",
+        "display": "flex",
+        "alignItems": "center",
+        "gap": "8px",
+        "cursor": "pointer",
+        "icon": {
+          "type": "edit",
+          "color": "#FFFFFF",
+          "size": "18px"
+        },
+        "text": {
+          "fontSize": "15px",
+          "fontWeight": "600",
+          "color": "#FFFFFF"
+        },
+        "hover": {
+          "background": "#2563EB"
+        }
+      }
+    }
+  },
+  "statsCard": {
+    "background": "#FFFFFF",
+    "borderRadius": "16px",
+    "padding": "32px",
+    "marginBottom": "24px",
+    "boxShadow": "0 1px 3px rgba(0, 0, 0, 0.1)",
+    "title": {
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "#111827",
+      "marginBottom": "24px"
+    },
+    "statsGrid": {
+      "display": "grid",
+      "gridTemplateColumns": "repeat(3, 1fr)",
+      "gap": "40px",
+      "stat": {
+        "display": "flex",
+        "flexDirection": "column",
+        "alignItems": "center",
+        "gap": "8px",
+        "value": {
+          "fontSize": "36px",
+          "fontWeight": "700",
+          "color": "#3B82F6"
+        },
+        "label": {
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "#6B7280",
+          "textAlign": "center"
+        }
+      }
+    }
+  },
+  "tagsCard": {
+    "background": "#FFFFFF",
+    "borderRadius": "16px",
+    "padding": "32px",
+    "marginBottom": "24px",
+    "boxShadow": "0 1px 3px rgba(0, 0, 0, 0.1)",
+    "title": {
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "#111827",
+      "marginBottom": "20px"
+    },
+    "tagsContainer": {
+      "display": "flex",
+      "flexWrap": "wrap",
+      "gap": "12px",
+      "tag": {
+        "background": "#EFF6FF",
+        "color": "#3B82F6",
+        "padding": "8px 16px",
+        "borderRadius": "20px",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "border": "1px solid #BFDBFE"
+      },
+      "tagNeutral": {
+        "background": "#F3F4F6",
+        "color": "#6B7280",
+        "padding": "8px 16px",
+        "borderRadius": "20px",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "border": "1px solid #E5E7EB"
+      }
+    }
+  },
+  "universityInfoCard": {
+    "background": "#FFFFFF",
+    "borderRadius": "16px",
+    "padding": "32px",
+    "marginBottom": "24px",
+    "boxShadow": "0 1px 3px rgba(0, 0, 0, 0.1)",
+    "title": {
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "#111827",
+      "marginBottom": "20px"
+    },
+    "tabs": {
+      "display": "flex",
+      "gap": "24px",
+      "borderBottom": "2px solid #E5E7EB",
+      "marginBottom": "24px",
+      "tab": {
+        "fontSize": "15px",
+        "fontWeight": "500",
+        "color": "#6B7280",
+        "padding": "12px 4px",
+        "cursor": "pointer",
+        "borderBottom": "2px solid transparent",
+        "marginBottom": "-2px",
+        "hover": {
+          "color": "#111827"
+        }
+      },
+      "tabActive": {
+        "color": "#3B82F6",
+        "borderBottomColor": "#3B82F6"
+      }
+    },
+    "content": {
+      "display": "grid",
+      "gridTemplateColumns": "1fr 1fr",
+      "gap": "32px",
+      "section": {
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "8px",
+        "label": {
+          "fontSize": "13px",
+          "fontWeight": "500",
+          "color": "#6B7280",
+          "textTransform": "uppercase",
+          "letterSpacing": "0.5px"
+        },
+        "value": {
+          "fontSize": "16px",
+          "fontWeight": "600",
+          "color": "#111827"
+        },
+        "rating": {
+          "display": "flex",
+          "alignItems": "center",
+          "gap": "8px",
+          "stars": {
+            "display": "flex",
+            "gap": "4px",
+            "color": "#FBBF24",
+            "size": "16px"
+          },
+          "score": {
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "color": "#111827"
+          }
+        }
+      }
+    }
+  },
+  "commentsCard": {
+    "background": "#FFFFFF",
+    "borderRadius": "16px",
+    "padding": "32px",
+    "boxShadow": "0 1px 3px rgba(0, 0, 0, 0.1)",
+    "title": {
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "#111827",
+      "marginBottom": "24px"
+    },
+    "comment": {
+      "padding": "24px 0",
+      "borderBottom": "1px solid #E5E7EB",
+      "header": {
+        "display": "flex",
+        "justifyContent": "space-between",
+        "alignItems": "flex-start",
+        "marginBottom": "12px",
+        "leftSection": {
+          "display": "flex",
+          "gap": "12px",
+          "alignItems": "center",
+          "avatar": {
+            "width": "48px",
+            "height": "48px",
+            "borderRadius": "50%",
+            "background": "#E5E7EB"
+          },
+          "info": {
+            "name": {
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "color": "#111827",
+              "marginBottom": "4px"
+            },
+            "rating": {
+              "display": "flex",
+              "gap": "4px",
+              "stars": {
+                "color": "#FBBF24",
+                "size": "14px"
+              }
+            }
+          }
+        },
+        "timestamp": {
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "color": "#9CA3AF"
+        }
+      },
+      "content": {
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "color": "#374151",
+        "lineHeight": "1.6",
+        "marginBottom": "12px"
+      },
+      "tags": {
+        "display": "flex",
+        "gap": "8px",
+        "marginBottom": "16px",
+        "tag": {
+          "background": "#EFF6FF",
+          "color": "#3B82F6",
+          "padding": "6px 12px",
+          "borderRadius": "16px",
+          "fontSize": "13px",
+          "fontWeight": "500"
+        },
+        "tagNeutral": {
+          "background": "#F3F4F6",
+          "color": "#6B7280",
+          "padding": "6px 12px",
+          "borderRadius": "16px",
+          "fontSize": "13px",
+          "fontWeight": "500"
+        }
+      },
+      "actions": {
+        "display": "flex",
+        "alignItems": "center",
+        "gap": "16px",
+        "question": {
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "color": "#6B7280"
+        },
+        "votes": {
+          "display": "flex",
+          "gap": "12px",
+          "button": {
+            "display": "flex",
+            "alignItems": "center",
+            "gap": "4px",
+            "background": "transparent",
+            "border": "none",
+            "cursor": "pointer",
+            "icon": {
+              "size": "16px",
+              "color": "#6B7280"
+            },
+            "count": {
+              "fontSize": "14px",
+              "fontWeight": "500",
+              "color": "#6B7280"
+            },
+            "hover": {
+              "icon": {
+                "color": "#3B82F6"
+              },
+              "count": {
+                "color": "#3B82F6"
+              }
+            }
+          }
+        }
+      }
+    },
+    "loadMoreButton": {
+      "background": "transparent",
+      "border": "none",
+      "color": "#3B82F6",
+      "fontSize": "15px",
+      "fontWeight": "600",
+      "padding": "16px",
+      "cursor": "pointer",
+      "textAlign": "center",
+      "width": "100%",
+      "marginTop": "16px",
+      "hover": {
+        "color": "#2563EB"
+      }
+    }
+  },
+  "typography": {
+    "fontFamily": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+  },
+  "colors": {
+    "primary": "#3B82F6",
+    "background": "#F3F4F6",
+    "cardBackground": "#FFFFFF",
+    "text": {
+      "primary": "#111827",
+      "secondary": "#374151",
+      "muted": "#6B7280",
+      "light": "#9CA3AF"
+    },
+    "border": "#E5E7EB",
+    "rating": "#FBBF24",
+    "tagBlue": {
+      "background": "#EFF6FF",
+      "text": "#3B82F6",
+      "border": "#BFDBFE"
+    },
+    "tagGray": {
+      "background": "#F3F4F6",
+      "text": "#6B7280",
+      "border": "#E5E7EB"
+    }
+  },
+  "spacing": {
+    "cardPadding": "32px",
+    "sectionGap": "24px",
+    "elementGap": "12px"
+  },
+  "borderRadius": {
+    "small": "10px",
+    "medium": "16px",
+    "large": "20px",
+    "full": "50%"
+  },
+  "shadows": {
+    "card": "0 1px 3px rgba(0, 0, 0, 0.1)"
+  }
+}
